@@ -20,6 +20,7 @@ public final class ModShaders {
     private static ShaderInstance logo;
     private static ShaderInstance iris;
     private static ShaderInstance expanseSky;
+    private static ShaderInstance screen;
 
     private ModShaders() {}
 
@@ -28,6 +29,7 @@ public final class ModShaders {
             event.registerShader(load(event, "title_sky"), s -> titleSky = s);
             event.registerShader(load(event, "logo"), s -> logo = s);
             event.registerShader(load(event, "iris"), s -> iris = s);
+            event.registerShader(load(event, "screen"), s -> screen = s);
             event.registerShader(new ShaderInstance(event.getResourceProvider(), Bellwardens.id("expanse_sky"),
                     DefaultVertexFormat.POSITION), s -> expanseSky = s);
         } catch (IOException e) {
@@ -53,6 +55,10 @@ public final class ModShaders {
 
     public static ShaderInstance expanseSky() {
         return expanseSky;
+    }
+
+    public static ShaderInstance screen() {
+        return screen;
     }
 
     /** Секунди для анімацій. Раз на годину починаються з нуля, щоб не втрачати точність. */

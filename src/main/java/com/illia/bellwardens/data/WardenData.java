@@ -154,7 +154,7 @@ public final class WardenData {
     }
 
     public int xpForNextLevel() {
-        return Math.round(40f * (float) Math.pow(level, 1.25));
+        return Math.round(40f * (float) Math.pow(level, 1.15));
     }
 
     public Rank rank() {

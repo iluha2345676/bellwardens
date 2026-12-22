@@ -40,6 +40,12 @@ public final class ServerConfig {
     public static final ModConfigSpec.BooleanValue ABILITY_PVP = B
             .comment("Whether abilities can affect other players")
             .define("abilityPvp", true);
+    public static final ModConfigSpec.DoubleValue PVP_DAMAGE = B
+            .comment("Damage multiplier of abilities, expanses and on-beat strikes against other players")
+            .defineInRange("pvpDamageMultiplier", 0.5, 0.0, 10.0);
+    public static final ModConfigSpec.IntValue BIND_RESPITE = B
+            .comment("How many ticks a player cannot be stunned or silenced again after such an effect ends. 0 turns this protection off")
+            .defineInRange("bindRespite", 40, 0, 1200);
     public static final ModConfigSpec.BooleanValue RANDOM_ATTUNEMENT = B
             .comment("Give a random attunement on first join. If false, it is chosen only through the bell ritual")
             .define("randomAttunement", true);

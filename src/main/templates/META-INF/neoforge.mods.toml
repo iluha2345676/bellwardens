@@ -7,9 +7,14 @@ modId="${mod_id}"
 version="${mod_version}"
 displayName="${mod_name}"
 authors="${mod_authors}"
+logoFile="bellwardens_logo.png"
+logoBlur=false
 description='''
 Забуті слова не зникають: вони осідають у Тихій Безодні й повертаються Нечутими.
 Стань дзвонарем, опануй свій лад, розгорни власний обшир і збери Перший Дзвін.
+
+Forgotten words never vanish: they sink into the Quiet Deep and come back as the Unheard.
+Become a bellwarden, master your attunement, unfold your own expanse and gather the First Bell.
 '''
 
 [[mixins]]

@@ -28,6 +28,12 @@ public enum Rank {
         return result;
     }
 
+    /** Наскільки пройдено шлях від цього рангу до наступного: від 0 до 1. Останній ранг росте до сотого рівня. */
+    public float progress(int level) {
+        int next = ordinal() + 1 < values().length ? values()[ordinal() + 1].minLevel : 100;
+        return Math.clamp((float) (level - minLevel) / (next - minLevel), 0f, 1f);
+    }
+
     public Component displayName() {
         return Component.translatable("rank.bellwardens." + name().toLowerCase(Locale.ROOT));
     }

@@ -1,5 +1,6 @@
 package com.illia.bellwardens.client.combat;
 
+import com.illia.bellwardens.client.shader.ScreenEffects;
 import com.illia.bellwardens.combat.Combo;
 import com.illia.bellwardens.combat.Finisher;
 import com.illia.bellwardens.network.BeatPayload;
@@ -94,6 +95,7 @@ public final class ClientCombat {
     // --- Такт ---
 
     public static void onBeat(BeatPayload payload) {
+        ScreenEffects.onBeat(payload);
         if (payload.kind() == BeatPayload.Kind.SWING) {
             beat = payload;
             beatStart = ticks;

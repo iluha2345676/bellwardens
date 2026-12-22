@@ -4,21 +4,30 @@ import net.neoforged.neoforge.common.ModConfigSpec;
 
 /** Клієнтський конфіг: якість ефектів, розмиття при виснаженні та рядок на екрані F3. */
 public final class ClientConfig {
-    /** Рівень якості задає кількість частинок. */
+    /** Рівень якості задає кількість частинок, дрібність кілець аури й ефекти екрана. */
     public enum Quality {
-        LOW(1), MEDIUM(2), ULTRA(4);
+        /** Без ефектів екрана, аури лише з кілець. */
+        LOW(1, 16, 0),
+        MEDIUM(2, 28, 6),
+        ULTRA(4, 48, 14);
 
         public final int particles;
+        /** На скільки відрізків ділиться кільце аури. */
+        public final int segments;
+        /** Скільки разів шейдер екрана бере картинку для розмиття. Нуль вимикає шейдер. */
+        public final int samples;
 
-        Quality(int particles) {
+        Quality(int particles, int segments, int samples) {
             this.particles = particles;
+            this.segments = segments;
+            this.samples = samples;
         }
     }
 
     private static final ModConfigSpec.Builder B = new ModConfigSpec.Builder();
 
     public static final ModConfigSpec.EnumValue<Quality> QUALITY = B
-            .comment("Amount of particles: LOW, MEDIUM or ULTRA")
+            .comment("LOW turns screen effects off, MEDIUM is the default, ULTRA adds more particles and smoother effects")
             .defineEnum("quality", Quality.MEDIUM);
     public static final ModConfigSpec.BooleanValue EXHAUSTION_BLUR = B
             .comment("Blur the screen while exhausted")
@@ -62,6 +71,16 @@ public final class ClientConfig {
     public static final ModConfigSpec.BooleanValue DOUBLE_TAP_DODGE = B
             .comment("Dodge by double-tapping a movement key")
             .define("doubleTapDodge", true);
+
+    public static final ModConfigSpec.DoubleValue SCREEN_EFFECTS = B
+            .comment("Strength of screen effects: sound rings, detuned picture, dash blur, low health edges. 0 turns them off")
+            .defineInRange("screenEffects", 1.0, 0.0, 1.0);
+    public static final ModConfigSpec.BooleanValue AURAS = B
+            .comment("Show rings, notches and bells around reinforced wardens")
+            .define("auras", true);
+    public static final ModConfigSpec.BooleanValue CAMERA_FOCUS = B
+            .comment("Narrow the view a little while a strong ability is charging")
+            .define("cameraFocus", true);
 
     public static final ModConfigSpec SPEC = B.build();
 

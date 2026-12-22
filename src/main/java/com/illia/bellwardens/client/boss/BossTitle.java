@@ -1,6 +1,7 @@
 package com.illia.bellwardens.client.boss;
 
 import com.illia.bellwardens.client.gui.Shapes;
+import com.illia.bellwardens.client.shader.ScreenEffects;
 import com.illia.bellwardens.entity.boss.PromiseKind;
 import net.minecraft.Util;
 import net.minecraft.client.DeltaTracker;
@@ -34,6 +35,7 @@ public final class BossTitle {
         line = newLine;
         color = newColor;
         start = Util.getMillis();
+        ScreenEffects.ring(0.7f, newColor);
     }
 
     public static void render(GuiGraphics graphics, DeltaTracker delta) {

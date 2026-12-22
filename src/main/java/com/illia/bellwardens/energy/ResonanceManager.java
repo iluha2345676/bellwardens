@@ -6,6 +6,7 @@ import com.illia.bellwardens.data.SkillNode;
 import com.illia.bellwardens.data.WardenData;
 import com.illia.bellwardens.item.Trinkets;
 import com.illia.bellwardens.item.WardenArmorItem;
+import com.illia.bellwardens.network.ModNetwork;
 import com.illia.bellwardens.network.RankUpPayload;
 import com.illia.bellwardens.registry.ModArmorMaterials;
 import com.illia.bellwardens.registry.ModEffects;
@@ -104,6 +105,8 @@ public final class ResonanceManager {
         }
         player.displayClientMessage(Component.translatable("message.bellwardens.level_up", data.level()), true);
         player.playNotifySound(SoundEvents.BELL_BLOCK, SoundSource.PLAYERS, 0.8f, 1.4f);
+        // Аура росте з рівнем, тож про нього мають знати всі поруч.
+        ModNetwork.broadcastAura(player);
         if (data.rank() != before) {
             PacketDistributor.sendToPlayer(player, new RankUpPayload(data.rank()));
         }

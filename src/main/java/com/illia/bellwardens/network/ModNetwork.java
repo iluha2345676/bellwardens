@@ -8,7 +8,7 @@ import net.neoforged.neoforge.network.registration.PayloadRegistrar;
 
 /** Реєструє пакети моду й містить короткі методи для їх надсилання. */
 public final class ModNetwork {
-    private static final String VERSION = "11";
+    private static final String VERSION = "12";
 
     private ModNetwork() {}
 

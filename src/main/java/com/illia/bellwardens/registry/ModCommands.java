@@ -152,6 +152,7 @@ public final class ModCommands {
 
     private static int setLevel(CommandSourceStack source, int level) throws CommandSyntaxException {
         WardenData.get(source.getPlayerOrException()).setLevel(level);
+        ModNetwork.broadcastAura(source.getPlayerOrException());
         return info(source);
     }
 

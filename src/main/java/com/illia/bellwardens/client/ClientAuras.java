@@ -13,33 +13,62 @@ import net.minecraft.util.RandomSource;
 import net.minecraft.world.entity.Entity;
 import org.joml.Vector3f;
 
-/** Аури гравців на клієнті: бурштиновий пил при підсиленні, кільця звуку при медитації, пушинки за німою ходою. */
+/** Аури гравців на клієнті: хто зараз підсилений, медитує чи тримає блок, і пил та пушинки навколо них. Форми аури малює AuraView. */
 public final class ClientAuras {
-    private static final DustParticleOptions AMBER = new DustParticleOptions(new Vector3f(1f, 0.66f, 0.2f), 0.8f);
-    private static final DustParticleOptions PATINA = new DustParticleOptions(new Vector3f(0.36f, 0.78f, 0.65f), 0.9f);
-    private static final int RING_PERIOD = 30;
+    private static final Vector3f AMBER = new Vector3f(1f, 0.66f, 0.2f);
+    private static final float APPEAR = 0.12f;
 
-    private static final Map<Integer, AuraPayload> ACTIVE = new HashMap<>();
+    /** Аура одного гравця. Проступає й тане поволі, тому живе трохи довше за саме підсилення. */
+    public static final class Aura {
+        private AuraPayload state;
+        private float shown;
+        private float before;
+        private float calm;
+        private float calmBefore;
 
-    private ClientAuras() {}
+        private Aura(AuraPayload state) {
+            this.state = state;
+        }
 
-    public static void update(AuraPayload aura) {
-        if (aura.reinforcing() || aura.meditating() || aura.guarding()) {
-            ACTIVE.put(aura.entityId(), aura);
-        } else {
-            ACTIVE.remove(aura.entityId());
+        public AuraPayload state() {
+            return state;
+        }
+
+        public float shown(float partialTick) {
+            return Mth.lerp(partialTick, before, shown);
+        }
+
+        /** Те саме для медитації. */
+        public float calm(float partialTick) {
+            return Mth.lerp(partialTick, calmBefore, calm);
+        }
+
+        private boolean isOver() {
+            return shown <= 0 && calm <= 0 && !state.reinforcing() && !state.meditating() && !state.guarding();
         }
     }
 
+    private static final Map<Integer, Aura> ACTIVE = new HashMap<>();
+
+    private ClientAuras() {}
+
+    public static void update(AuraPayload next) {
+        ACTIVE.computeIfAbsent(next.entityId(), id -> new Aura(next)).state = next;
+    }
+
+    public static Map<Integer, Aura> active() {
+        return ACTIVE;
+    }
+
     public static boolean isGuarding(int entityId) {
-        AuraPayload aura = ACTIVE.get(entityId);
-        return aura != null && aura.guarding();
+        Aura aura = ACTIVE.get(entityId);
+        return aura != null && aura.state.guarding();
     }
 
     /** Чи ступає гравець німою ходою: його кроків не чути нікому. */
     public static boolean isHushed(int entityId) {
-        AuraPayload aura = ACTIVE.get(entityId);
-        return aura != null && aura.voiceless() && aura.reinforcing();
+        Aura aura = ACTIVE.get(entityId);
+        return aura != null && aura.state.voiceless() && aura.state.reinforcing();
     }
 
     static void forget(int entityId) {
@@ -56,51 +85,39 @@ public final class ClientAuras {
             return;
         }
         int count = ClientConfig.QUALITY.get().particles;
-        for (AuraPayload aura : ACTIVE.values()) {
-            Entity entity = level.getEntity(aura.entityId());
-            if (entity == null || entity.isInvisible()) {
+        ACTIVE.values().removeIf(Aura::isOver);
+        for (Aura aura : ACTIVE.values()) {
+            aura.before = aura.shown;
+            aura.shown = Mth.approach(aura.shown, aura.state.reinforcing() ? 1 : 0, APPEAR);
+            aura.calmBefore = aura.calm;
+            aura.calm = Mth.approach(aura.calm, aura.state.meditating() ? 1 : 0, APPEAR / 2);
+            Entity entity = level.getEntity(aura.state.entityId());
+            if (entity == null || entity.isInvisible() || !aura.state.reinforcing()) {
                 continue;
             }
-            if (aura.reinforcing()) {
+            if (!aura.state.voiceless()) {
                 // Від першої особи пил лишається біля ніг, щоб не закривати огляд.
-                boolean ownView = entity == minecraft.getCameraEntity()
-                        && minecraft.options.getCameraType().isFirstPerson();
-                if (!aura.voiceless()) {
-                    spawnBodyAura(level, entity, count, ownView ? 0.4 : 1.0);
-                } else if (entity.tickCount % 4 == 0) {
-                    level.addParticle(ModParticles.LINT.get(), entity.getRandomX(0.6), entity.getY() + 0.1, entity.getRandomZ(0.6), 0, 0.01, 0);
-                }
-            }
-            if (aura.meditating()) {
-                spawnRing(level, entity, count);
+                boolean ownView = entity == minecraft.getCameraEntity() && minecraft.options.getCameraType().isFirstPerson();
+                spawnDust(level, entity, count, ownView ? 0.3 : 1.0);
+            } else if (entity.tickCount % 4 == 0) {
+                level.addParticle(ModParticles.LINT.get(), entity.getRandomX(0.6), entity.getY() + 0.1, entity.getRandomZ(0.6), 0, 0.01, 0);
             }
         }
     }
 
-    private static void spawnBodyAura(ClientLevel level, Entity entity, int count, double heightPart) {
+    private static void spawnDust(ClientLevel level, Entity entity, int count, double heightPart) {
         RandomSource random = level.random;
         for (int i = 0; i < count; i++) {
+            if (random.nextBoolean()) {
+                continue;
+            }
             double angle = random.nextDouble() * Mth.TWO_PI;
-            double radius = entity.getBbWidth() * 0.8;
-            level.addParticle(AMBER,
+            double radius = entity.getBbWidth() * 0.9;
+            level.addParticle(new DustParticleOptions(AMBER, 0.6f),
                     entity.getX() + Math.cos(angle) * radius,
                     entity.getY() + random.nextDouble() * entity.getBbHeight() * heightPart,
                     entity.getZ() + Math.sin(angle) * radius,
                     0, 0.05, 0);
-        }
-    }
-
-    private static void spawnRing(ClientLevel level, Entity entity, int count) {
-        double radius = 0.4 + 2.0 * (entity.tickCount % RING_PERIOD) / RING_PERIOD;
-        int points = 4 * count;
-        double offset = entity.tickCount * 0.35;
-        for (int i = 0; i < points; i++) {
-            double angle = offset + Mth.TWO_PI * i / points;
-            level.addParticle(PATINA,
-                    entity.getX() + Math.cos(angle) * radius,
-                    entity.getY() + 0.1,
-                    entity.getZ() + Math.sin(angle) * radius,
-                    0, 0, 0);
         }
     }
 }

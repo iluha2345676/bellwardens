@@ -1,8 +1,16 @@
 package com.illia.bellwardens.client.anim;
 
 import com.illia.bellwardens.ability.Gesture;
+import com.illia.bellwardens.client.ClientAuras;
+import com.illia.bellwardens.client.aura.PalmRings;
+import com.illia.bellwardens.client.render.WaterMesh;
+import com.illia.bellwardens.client.shader.ModShaders;
+import com.illia.bellwardens.config.ClientConfig;
+import com.illia.bellwardens.data.WardenData;
 import com.illia.bellwardens.expanse.Expanse;
 import com.illia.bellwardens.network.CastPayload;
+import com.illia.bellwardens.particle.RingOptions;
+import com.illia.bellwardens.technique.Attunement;
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.math.Axis;
 import java.util.HashMap;
@@ -81,11 +89,32 @@ public final class HandGestures {
         return phase < 1 ? phase : -1;
     }
 
+    /** Чи власний гравець довів жест до кінця, а не урвав його. */
+    public static boolean isReleased() {
+        Minecraft minecraft = Minecraft.getInstance();
+        return minecraft.player != null && phase(minecraft.player.getId(), 0) >= 1;
+    }
+
     /** Чи тримає власний гравець жест обширу. */
     public static boolean isListening() {
         Minecraft minecraft = Minecraft.getInstance();
         Active active = minecraft.player == null ? null : ACTIVE.get(minecraft.player.getId());
         return active != null && active.gesture == Gesture.LISTEN && active.phase(minecraft.level.getGameTime(), 0) < 1;
+    }
+
+    /** Час жесту будь-якого гравця: до 1 замах, до 2 завершення. Від'ємний, якщо жесту немає. */
+    public static float phase(int entityId, float partialTick) {
+        Active active = ACTIVE.isEmpty() ? null : ACTIVE.get(entityId);
+        Minecraft minecraft = Minecraft.getInstance();
+        return active == null || minecraft.level == null ? -1 : active.phase(minecraft.level.getGameTime(), partialTick);
+    }
+
+    /** Колір кіл навколо долонь: лад гравця, підсвітлений бурштином. Чужий лад відомий з його аури. */
+    public static int color(AbstractClientPlayer player) {
+        ClientAuras.Aura aura = ClientAuras.active().get(player.getId());
+        Attunement attunement = player == Minecraft.getInstance().player ? WardenData.get(player).attunement()
+                : aura == null ? null : aura.state().attunement().orElse(null);
+        return attunement == null ? RingOptions.AMBER : WaterMesh.mix(attunement.color(), 0xFFE2B0, 0.4f);
     }
 
     // --- Від першої особи ---
@@ -99,12 +128,12 @@ public final class HandGestures {
         event.setCanceled(true);
         if (event.getHand() == InteractionHand.MAIN_HAND) {
             float phase = active.phase(minecraft.level.getGameTime(), event.getPartialTick());
-            renderArm(event, minecraft.player, 1, pose(active.gesture, true, phase));
-            renderArm(event, minecraft.player, -1, pose(active.gesture, false, phase));
+            renderArm(event, minecraft.player, 1, pose(active.gesture, true, phase), phase);
+            renderArm(event, minecraft.player, -1, pose(active.gesture, false, phase), phase);
         }
     }
 
-    private static void renderArm(RenderHandEvent event, AbstractClientPlayer player, int side, Pose arm) {
+    private static void renderArm(RenderHandEvent event, AbstractClientPlayer player, int side, Pose arm, float phase) {
         PlayerRenderer renderer = (PlayerRenderer) Minecraft.getInstance().getEntityRenderDispatcher().getRenderer(player);
         PoseStack poseStack = event.getPoseStack();
         poseStack.pushPose();
@@ -121,6 +150,11 @@ public final class HandGestures {
             renderer.renderRightHand(poseStack, event.getMultiBufferSource(), event.getPackedLight(), player);
         } else {
             renderer.renderLeftHand(poseStack, event.getMultiBufferSource(), event.getPackedLight(), player);
+        }
+        if (ClientConfig.AURAS.get()) {
+            // Плече моделі руки стоїть за п'ять пікселів убік і два вниз від початку координат.
+            poseStack.translate(side * -0.3125f, 0.125f, 0);
+            PalmRings.draw(poseStack, event.getMultiBufferSource(), side * -0.0625f, phase, color(player), ModShaders.seconds());
         }
         poseStack.popPose();
     }

@@ -2,6 +2,6 @@
   "cost": 12,
   "cooldown": 70,
   "cast_time": 4,
-  "damage": 4,
+  "damage": 5.5,
   "radius": 20
 }

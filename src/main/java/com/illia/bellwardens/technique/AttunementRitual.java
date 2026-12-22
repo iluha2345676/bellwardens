@@ -115,7 +115,7 @@ public final class AttunementRitual {
         RingOptions.send(player.serverLevel(), player.position(), attunement.color(), 6);
         player.level().playSound(null, player.blockPosition(), 
                 attunement == Attunement.VOICELESS ? ModSounds.VOICELESS_VOW.get() : ModSounds.SKILL_UNLOCK.get(), SoundSource.PLAYERS, 1, 0.8f);
-        ModNetwork.syncData(player);
+        ModNetwork.syncAll(player);
     }
 
     private static boolean isOffering(ItemStack stack, Attunement attunement) {

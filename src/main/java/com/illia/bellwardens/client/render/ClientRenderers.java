@@ -1,5 +1,6 @@
 package com.illia.bellwardens.client.render;
 
+import com.illia.bellwardens.client.aura.PalmRings;
 import com.illia.bellwardens.client.expanse.ExpanseSky;
 import com.illia.bellwardens.client.expanse.ExpanseTravelScreen;
 import com.illia.bellwardens.client.particle.DropletParticle;
@@ -9,6 +10,8 @@ import com.illia.bellwardens.registry.ModEntities;
 import com.illia.bellwardens.registry.ModParticles;
 import net.minecraft.client.renderer.entity.NoopRenderer;
 import net.minecraft.client.renderer.entity.ThrownItemRenderer;
+import net.minecraft.client.renderer.entity.player.PlayerRenderer;
+import net.minecraft.client.resources.PlayerSkin;
 import net.neoforged.neoforge.client.event.EntityRenderersEvent;
 import net.neoforged.neoforge.client.event.RegisterDimensionSpecialEffectsEvent;
 import net.neoforged.neoforge.client.event.RegisterDimensionTransitionScreenEvent;
@@ -80,6 +83,15 @@ public final class ClientRenderers {
         event.registerEntityRenderer(ModEntities.PLOT.get(), PlotRenderer::new);
         event.registerEntityRenderer(ModEntities.EXPANSE_SHELL.get(), ExpanseShellRenderer::new);
         event.registerEntityRenderer(ModEntities.SMALL_CIRCLE.get(), SmallCircleRenderer::new);
+    }
+
+    /** Кола навколо долонь малюються на обох моделях гравця: зі звичайними й тонкими руками. */
+    public static void addLayers(EntityRenderersEvent.AddLayers event) {
+        for (PlayerSkin.Model skin : event.getSkins()) {
+            if (event.getSkin(skin) instanceof PlayerRenderer renderer) {
+                renderer.addLayer(new PalmRings.Layer(renderer));
+            }
+        }
     }
 
     public static void registerSky(RegisterDimensionSpecialEffectsEvent event) {

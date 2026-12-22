@@ -3,7 +3,9 @@ package com.illia.bellwardens.client;
 import com.illia.bellwardens.Bellwardens;
 import com.illia.bellwardens.client.anim.HandGestures;
 import com.illia.bellwardens.client.anim.StrikeAnimations;
+import com.illia.bellwardens.client.aura.AuraView;
 import com.illia.bellwardens.client.boss.ClientBoss;
+import com.illia.bellwardens.client.combat.CameraFocus;
 import com.illia.bellwardens.client.combat.CameraShake;
 import com.illia.bellwardens.client.combat.ClientCombat;
 import com.illia.bellwardens.client.combat.CombatInput;
@@ -14,6 +16,7 @@ import com.illia.bellwardens.client.expanse.ClientExpanse;
 import com.illia.bellwardens.client.expanse.ExpanseCinematic;
 import com.illia.bellwardens.client.expanse.ExpanseSky;
 import com.illia.bellwardens.client.gui.wheel.AbilityWheelScreen;
+import com.illia.bellwardens.client.shader.ScreenEffects;
 import com.illia.bellwardens.client.zone.ClientZone;
 import com.illia.bellwardens.client.zone.ZoneView;
 import com.illia.bellwardens.config.ClientConfig;
@@ -67,6 +70,8 @@ public final class ClientEvents {
             StrikeAnimations.tick(minecraft);
             ClientCombat.tick(minecraft);
             CameraShake.tick();
+            CameraFocus.tick();
+            ScreenEffects.tick(minecraft);
             EchoTrail.tick(minecraft);
             ClientBoss.tick(minecraft);
             ClientExpanse.tick(minecraft);
@@ -111,6 +116,14 @@ public final class ClientEvents {
     }
 
     @SubscribeEvent
+    public static void onFov(ViewportEvent.ComputeFov event) {
+        // Руки малюються з власним полем зору, його не чіпаємо.
+        if (event.usedConfiguredFov()) {
+            CameraFocus.apply(event);
+        }
+    }
+
+    @SubscribeEvent
     public static void onFog(ViewportEvent.RenderFog event) {
         ExpanseSky.setupFog(event);
         ClientZone.setupFog(event);
@@ -126,6 +139,7 @@ public final class ClientEvents {
     public static void onRenderLevel(RenderLevelStageEvent event) {
         ClientExpanse.render(event);
         ZoneView.render(event);
+        AuraView.render(event);
         EchoTrail.render(event);
         DamageNumbers.render(event);
     }
@@ -145,15 +159,20 @@ public final class ClientEvents {
         ClientBoss.clear();
         ClientZone.clear();
         ClientCombat.clear();
+        CameraFocus.clear();
+        ScreenEffects.clear();
         StrikeAnimations.clear();
         EchoTrail.clear();
         DamageNumbers.clear();
     }
 
-    /** Розмиває світ до малювання інтерфейсу, тому сам HUD лишається чітким. */
+    /** Ефекти екрана й розмиття лягають на світ до малювання інтерфейсу, тому сам HUD лишається чітким. */
     @SubscribeEvent
     public static void onRenderGui(RenderGuiEvent.Pre event) {
         Minecraft minecraft = Minecraft.getInstance();
+        if (minecraft.player != null) {
+            ScreenEffects.render(event.getGuiGraphics(), event.getPartialTick().getGameTimeDeltaPartialTick(false));
+        }
         if (minecraft.player == null || minecraft.screen != null || !ClientConfig.EXHAUSTION_BLUR.get()
                 || !WardenData.get(minecraft.player).isExhausted()) {
             return;

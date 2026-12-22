@@ -2,7 +2,7 @@
   "cost": 60,
   "cooldown": 900,
   "cast_time": 14,
-  "damage": 10,
+  "damage": 14,
   "radius": 8,
   "duration": 90
 }

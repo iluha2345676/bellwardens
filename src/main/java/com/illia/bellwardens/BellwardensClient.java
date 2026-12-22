@@ -23,6 +23,7 @@ public final class BellwardensClient {
         modBus.addListener(ModShaders::register);
         modBus.addListener(HudLayers::register);
         modBus.addListener(ClientRenderers::registerEntities);
+        modBus.addListener(ClientRenderers::addLayers);
         modBus.addListener(ClientRenderers::registerParticles);
         modBus.addListener(ClientRenderers::registerSky);
         modBus.addListener(ClientRenderers::registerTravelScreens);

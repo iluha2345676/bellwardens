@@ -1,6 +1,7 @@
 package com.illia.bellwardens.client.gui.hud;
 
 import com.illia.bellwardens.client.gui.Shapes;
+import com.illia.bellwardens.client.shader.ScreenEffects;
 import com.illia.bellwardens.data.Rank;
 import com.illia.bellwardens.registry.ModSounds;
 import net.minecraft.Util;
@@ -24,6 +25,7 @@ public final class RankUpOverlay {
     public static void play(Rank newRank) {
         rank = newRank;
         startedAt = Util.getMillis();
+        ScreenEffects.ring(1, 0xF0B04E);
         Minecraft.getInstance().getSoundManager().play(SimpleSoundInstance.forUI(ModSounds.RANK_UP.get(), 1f, 1f));
     }
 

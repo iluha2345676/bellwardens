@@ -3,6 +3,7 @@ package com.illia.bellwardens.client.anim;
 import com.illia.bellwardens.client.ClientAuras;
 import com.illia.bellwardens.client.combat.CameraShake;
 import com.illia.bellwardens.client.combat.EchoTrail;
+import com.illia.bellwardens.client.shader.ScreenEffects;
 import com.illia.bellwardens.combat.Strike;
 import com.illia.bellwardens.network.StrikePayload;
 import com.mojang.blaze3d.vertex.PoseStack;
@@ -63,6 +64,7 @@ public final class StrikeAnimations {
         }
         if (minecraft.player != null && payload.entityId() == minecraft.player.getId()) {
             stopSwing(minecraft.player);
+            ScreenEffects.onStrike(payload.strike());
             CameraShake.add(switch (payload.strike()) {
                 case HAMMER -> 0.9f;
                 case BEAT, PARRY -> 0.6f;

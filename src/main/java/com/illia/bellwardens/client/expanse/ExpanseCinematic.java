@@ -2,6 +2,7 @@ package com.illia.bellwardens.client.expanse;
 
 import com.illia.bellwardens.client.gui.Shapes;
 import com.illia.bellwardens.client.render.WaterMesh;
+import com.illia.bellwardens.client.shader.ScreenEffects;
 import com.illia.bellwardens.config.ClientConfig;
 import com.illia.bellwardens.expanse.Expanse;
 import com.illia.bellwardens.network.ExpanseOpenPayload;
@@ -38,6 +39,7 @@ public final class ExpanseCinematic {
         Minecraft minecraft = Minecraft.getInstance();
         attunement = payload.attunement();
         titleStart = Util.getMillis();
+        ScreenEffects.ring(1, attunement.color());
         if (minecraft.player != null && payload.openerId() == minecraft.player.getId() && ClientConfig.CINEMATIC_CAMERA.get()
                 && previousCamera == null) {
             previousCamera = minecraft.options.getCameraType();
