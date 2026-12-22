@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SS",
+    "SS"
+  ],
+  "result": {
+    "id": "bellwardens:salt_bricks",
+    "count": 4
+  },
+  "key": {
+    "S": {
+      "item": "bellwardens:salt_block"
+    }
+  }
+}

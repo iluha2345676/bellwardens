@@ -1,0 +1,8 @@
+{
+  "cost": 80,
+  "cooldown": 1200,
+  "cast_time": 40,
+  "damage": 5.5,
+  "radius": 12,
+  "duration": 800
+}

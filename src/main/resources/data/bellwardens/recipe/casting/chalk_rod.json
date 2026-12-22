@@ -1,0 +1,21 @@
+{
+  "type": "bellwardens:casting",
+  "ingredients": [
+    {
+      "item": "bellwardens:bell_bronze_ingot",
+      "count": 3
+    },
+    {
+      "item": "minecraft:calcite",
+      "count": 4
+    },
+    {
+      "item": "minecraft:string",
+      "count": 3
+    }
+  ],
+  "result": {
+    "id": "bellwardens:chalk_rod"
+  },
+  "fill": 36
+}

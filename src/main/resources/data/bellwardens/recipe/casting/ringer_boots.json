@@ -1,0 +1,17 @@
+{
+  "type": "bellwardens:casting",
+  "ingredients": [
+    {
+      "item": "bellwardens:bell_bronze_ingot",
+      "count": 1
+    },
+    {
+      "item": "minecraft:leather",
+      "count": 3
+    }
+  ],
+  "result": {
+    "id": "bellwardens:ringer_boots"
+  },
+  "fill": 44
+}

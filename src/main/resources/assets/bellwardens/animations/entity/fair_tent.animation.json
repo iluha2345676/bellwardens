@@ -1,0 +1,83 @@
+{
+ "format_version": "1.8.0",
+ "animations": {
+  "fair_tent.idle": {
+   "animation_length": 2,
+   "bones": {
+    "tent": {
+     "scale": {
+      "0.00": [
+       1,
+       1,
+       1
+      ],
+      "1.00": [
+       1.02,
+       0.98,
+       1.02
+      ],
+      "2.00": [
+       1,
+       1,
+       1
+      ]
+     }
+    }
+   },
+   "loop": true
+  },
+  "fair_tent.open": {
+   "animation_length": 0.5,
+   "bones": {
+    "flap_left": {
+     "rotation": {
+      "0.00": [
+       0,
+       0,
+       0
+      ],
+      "0.50": [
+       0,
+       110,
+       0
+      ]
+     }
+    },
+    "flap_right": {
+     "rotation": {
+      "0.00": [
+       0,
+       0,
+       0
+      ],
+      "0.50": [
+       0,
+       -110,
+       0
+      ]
+     }
+    },
+    "tent": {
+     "scale": {
+      "0.00": [
+       1,
+       1,
+       1
+      ],
+      "0.25": [
+       1.06,
+       1.05,
+       1.06
+      ],
+      "0.50": [
+       1,
+       1,
+       1
+      ]
+     }
+    }
+   },
+   "loop": "hold_on_last_frame"
+  }
+ }
+}

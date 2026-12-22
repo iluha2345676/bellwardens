@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " S ",
+    "STS",
+    " S "
+  ],
+  "result": {
+    "id": "bellwardens:salt_lamp",
+    "count": 2
+  },
+  "key": {
+    "S": {
+      "item": "bellwardens:salt_block"
+    },
+    "T": {
+      "item": "minecraft:torch"
+    }
+  }
+}

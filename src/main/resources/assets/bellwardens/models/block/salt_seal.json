@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "bellwardens:block/salt_seal"
+  },
+  "render_type": "minecraft:translucent"
+}

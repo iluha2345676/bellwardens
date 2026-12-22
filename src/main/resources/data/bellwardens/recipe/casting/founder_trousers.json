@@ -1,0 +1,17 @@
+{
+  "type": "bellwardens:casting",
+  "ingredients": [
+    {
+      "item": "bellwardens:bell_bronze_ingot",
+      "count": 7
+    },
+    {
+      "item": "minecraft:leather",
+      "count": 3
+    }
+  ],
+  "result": {
+    "id": "bellwardens:founder_trousers"
+  },
+  "fill": 40
+}

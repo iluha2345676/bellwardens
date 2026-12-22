@@ -1,0 +1,21 @@
+{
+  "type": "bellwardens:casting",
+  "ingredients": [
+    {
+      "item": "bellwardens:bell_bronze_ingot",
+      "count": 4
+    },
+    {
+      "item": "minecraft:amethyst_shard",
+      "count": 2
+    },
+    {
+      "item": "minecraft:string",
+      "count": 2
+    }
+  ],
+  "result": {
+    "id": "bellwardens:clapper_pendant"
+  },
+  "fill": 44
+}

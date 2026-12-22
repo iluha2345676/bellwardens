@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "phase=out": {
+      "model": "bellwardens:block/window_candle"
+    },
+    "phase=waiting": {
+      "model": "bellwardens:block/window_candle_lit"
+    },
+    "phase=met": {
+      "model": "bellwardens:block/window_candle_lit"
+    }
+  }
+}

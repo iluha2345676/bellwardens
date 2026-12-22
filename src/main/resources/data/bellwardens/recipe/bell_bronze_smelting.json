@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": [
+    {
+      "item": "bellwardens:raw_chime"
+    },
+    {
+      "item": "bellwardens:chime_ore"
+    },
+    {
+      "item": "bellwardens:deepslate_chime_ore"
+    }
+  ],
+  "result": {
+    "id": "bellwardens:bell_bronze_ingot"
+  },
+  "experience": 0.8,
+  "cookingtime": 200
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "phase=still": {
+      "model": "bellwardens:block/echo_stone_still"
+    },
+    "phase=knocking": {
+      "model": "bellwardens:block/echo_stone_knocking"
+    },
+    "phase=listening": {
+      "model": "bellwardens:block/echo_stone_listening"
+    },
+    "phase=answered": {
+      "model": "bellwardens:block/echo_stone_answered"
+    }
+  }
+}

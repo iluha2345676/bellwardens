@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "entries": [
+    "bellwardens:shard_dawn",
+    "bellwardens:shard_bread",
+    "bellwardens:shard_road",
+    "bellwardens:shard_well",
+    "bellwardens:shard_lamp",
+    "bellwardens:shard_letter",
+    "bellwardens:shard_fence",
+    "bellwardens:shard_song",
+    "bellwardens:shard_coat",
+    "bellwardens:shard_game",
+    "bellwardens:shard_tooth",
+    "bellwardens:shard_name"
+  ]
+}

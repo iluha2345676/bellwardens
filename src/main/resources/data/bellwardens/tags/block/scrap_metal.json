@@ -1,0 +1,24 @@
+{
+  "values": [
+    "minecraft:iron_block",
+    "minecraft:raw_iron_block",
+    "minecraft:iron_bars",
+    "minecraft:iron_door",
+    "minecraft:iron_trapdoor",
+    "minecraft:chain",
+    "minecraft:hopper",
+    "minecraft:cauldron",
+    "minecraft:anvil",
+    "minecraft:chipped_anvil",
+    "minecraft:damaged_anvil",
+    "minecraft:rail",
+    "minecraft:powered_rail",
+    "minecraft:detector_rail",
+    "minecraft:activator_rail",
+    "minecraft:lantern",
+    "minecraft:soul_lantern",
+    "minecraft:bell",
+    "minecraft:blast_furnace",
+    "minecraft:smithing_table"
+  ]
+}

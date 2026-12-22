@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BSB",
+    "BCB",
+    "B B"
+  ],
+  "result": {
+    "id": "bellwardens:reminder_silent"
+  },
+  "key": {
+    "B": {
+      "item": "bellwardens:bell_bronze_ingot"
+    },
+    "S": {
+      "item": "minecraft:string"
+    },
+    "C": {
+      "item": "minecraft:echo_shard"
+    }
+  }
+}

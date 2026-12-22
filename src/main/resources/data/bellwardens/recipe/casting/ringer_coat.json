@@ -1,0 +1,21 @@
+{
+  "type": "bellwardens:casting",
+  "ingredients": [
+    {
+      "item": "bellwardens:bell_bronze_ingot",
+      "count": 3
+    },
+    {
+      "tag": "minecraft:wool",
+      "count": 6
+    },
+    {
+      "item": "minecraft:string",
+      "count": 4
+    }
+  ],
+  "result": {
+    "id": "bellwardens:ringer_coat"
+  },
+  "fill": 44
+}

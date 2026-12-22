@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "bellwardens:bell_bronze_ingot"
+    }
+  },
+  "result": {
+    "id": "bellwardens:bell_bronze_block"
+  }
+}

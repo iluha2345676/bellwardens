@@ -1,0 +1,17 @@
+{
+  "type": "bellwardens:casting",
+  "ingredients": [
+    {
+      "item": "bellwardens:bell_bronze_ingot",
+      "count": 2
+    },
+    {
+      "tag": "minecraft:wool",
+      "count": 5
+    }
+  ],
+  "result": {
+    "id": "bellwardens:ringer_trousers"
+  },
+  "fill": 44
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "HHH",
+    "RCR",
+    "HHH"
+  ],
+  "result": {
+    "id": "bellwardens:reminder_field_watch"
+  },
+  "key": {
+    "H": {
+      "item": "minecraft:wheat"
+    },
+    "R": {
+      "item": "minecraft:string"
+    },
+    "C": {
+      "item": "bellwardens:raw_chime"
+    }
+  }
+}

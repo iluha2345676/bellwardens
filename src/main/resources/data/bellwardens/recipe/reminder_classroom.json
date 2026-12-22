@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " B ",
+    "PCP",
+    " K "
+  ],
+  "result": {
+    "id": "bellwardens:reminder_classroom"
+  },
+  "key": {
+    "B": {
+      "item": "bellwardens:bell_bronze_ingot"
+    },
+    "P": {
+      "item": "minecraft:paper"
+    },
+    "K": {
+      "item": "minecraft:book"
+    },
+    "C": {
+      "item": "bellwardens:raw_chime"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "bellwardens:expanse",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "bellwardens:expanse",
+      "layers": [],
+      "structure_overrides": [],
+      "features": false,
+      "lakes": false
+    }
+  }
+}

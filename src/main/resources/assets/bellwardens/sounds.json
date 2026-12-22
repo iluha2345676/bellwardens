@@ -1,0 +1,1258 @@
+{
+  "music.title": {
+    "sounds": [
+      {
+        "name": "bellwardens:music/title",
+        "stream": true
+      }
+    ]
+  },
+  "ui.tag_hover": {
+    "sounds": [
+      "bellwardens:ui/tag_hover"
+    ],
+    "subtitle": "subtitles.bellwardens.tag_hover"
+  },
+  "ui.tag_press": {
+    "sounds": [
+      "bellwardens:ui/tag_press"
+    ],
+    "subtitle": "subtitles.bellwardens.tag_press"
+  },
+  "ui.codex_open": {
+    "sounds": [
+      "bellwardens:ui/codex_open"
+    ],
+    "subtitle": "subtitles.bellwardens.codex_open"
+  },
+  "ui.skill_unlock": {
+    "sounds": [
+      "bellwardens:ui/skill_unlock"
+    ],
+    "subtitle": "subtitles.bellwardens.skill_unlock"
+  },
+  "ui.rank_up": {
+    "sounds": [
+      "bellwardens:ui/rank_up"
+    ],
+    "subtitle": "subtitles.bellwardens.rank_up"
+  },
+  "tide.wave": {
+    "sounds": [
+      "bellwardens:tide/wave"
+    ],
+    "subtitle": "subtitles.bellwardens.tide.wave"
+  },
+  "tide.anchor": {
+    "sounds": [
+      "bellwardens:tide/anchor"
+    ],
+    "subtitle": "subtitles.bellwardens.tide.anchor"
+  },
+  "tide.shallows": {
+    "sounds": [
+      "bellwardens:tide/shallows"
+    ],
+    "subtitle": "subtitles.bellwardens.tide.shallows"
+  },
+  "tide.slam": {
+    "sounds": [
+      "bellwardens:tide/slam"
+    ],
+    "subtitle": "subtitles.bellwardens.tide.slam"
+  },
+  "tide.toll": {
+    "sounds": [
+      "bellwardens:tide/toll"
+    ],
+    "subtitle": "subtitles.bellwardens.tide.toll"
+  },
+  "expanse.charge": {
+    "sounds": [
+      "bellwardens:expanse/charge"
+    ],
+    "subtitle": "subtitles.bellwardens.expanse.charge"
+  },
+  "expanse.open": {
+    "sounds": [
+      "bellwardens:expanse/open"
+    ],
+    "subtitle": "subtitles.bellwardens.expanse.open"
+  },
+  "expanse.close": {
+    "sounds": [
+      "bellwardens:expanse/close"
+    ],
+    "subtitle": "subtitles.bellwardens.expanse.close"
+  },
+  "expanse.crack": {
+    "sounds": [
+      "bellwardens:expanse/crack"
+    ],
+    "subtitle": "subtitles.bellwardens.expanse.crack"
+  },
+  "expanse.clash": {
+    "sounds": [
+      "bellwardens:expanse/clash"
+    ],
+    "subtitle": "subtitles.bellwardens.expanse.clash"
+  },
+  "expanse.toll": {
+    "sounds": [
+      "bellwardens:expanse/toll"
+    ],
+    "subtitle": "subtitles.bellwardens.expanse.toll"
+  },
+  "expanse.seabed_surge": {
+    "sounds": [
+      "bellwardens:expanse/seabed_surge"
+    ],
+    "subtitle": "subtitles.bellwardens.expanse.seabed_surge"
+  },
+  "circle.open": {
+    "sounds": [
+      "bellwardens:circle/open"
+    ],
+    "subtitle": "subtitles.bellwardens.circle.open"
+  },
+  "circle.counter": {
+    "sounds": [
+      "bellwardens:circle/counter"
+    ],
+    "subtitle": "subtitles.bellwardens.circle.counter"
+  },
+  "expanse.seabed_ambient": {
+    "sounds": [
+      {
+        "name": "bellwardens:expanse/seabed_ambient",
+        "stream": true
+      }
+    ]
+  },
+  "beat.hit": {
+    "sounds": [
+      "bellwardens:beat/hit"
+    ],
+    "subtitle": "subtitles.bellwardens.beat.hit"
+  },
+  "beat.miss": {
+    "sounds": [
+      "bellwardens:beat/miss"
+    ],
+    "subtitle": "subtitles.bellwardens.beat.miss"
+  },
+  "beat.full": {
+    "sounds": [
+      "bellwardens:beat/full"
+    ],
+    "subtitle": "subtitles.bellwardens.beat.full"
+  },
+  "combo.swing": {
+    "sounds": [
+      "bellwardens:combo/swing"
+    ],
+    "subtitle": "subtitles.bellwardens.combo.swing"
+  },
+  "combo.round": {
+    "sounds": [
+      "bellwardens:combo/round"
+    ],
+    "subtitle": "subtitles.bellwardens.combo.round"
+  },
+  "combo.toll": {
+    "sounds": [
+      "bellwardens:combo/toll"
+    ],
+    "subtitle": "subtitles.bellwardens.combo.toll"
+  },
+  "combat.dodge": {
+    "sounds": [
+      "bellwardens:combat/dodge"
+    ],
+    "subtitle": "subtitles.bellwardens.combat.dodge"
+  },
+  "combat.guard": {
+    "sounds": [
+      "bellwardens:combat/guard"
+    ],
+    "subtitle": "subtitles.bellwardens.combat.guard"
+  },
+  "combat.guard_break": {
+    "sounds": [
+      "bellwardens:combat/guard_break"
+    ],
+    "subtitle": "subtitles.bellwardens.combat.guard_break"
+  },
+  "combat.parry": {
+    "sounds": [
+      "bellwardens:combat/parry"
+    ],
+    "subtitle": "subtitles.bellwardens.combat.parry"
+  },
+  "breath.in": {
+    "sounds": [
+      "bellwardens:breath/in"
+    ],
+    "subtitle": "subtitles.bellwardens.breath.in"
+  },
+  "breath.out": {
+    "sounds": [
+      "bellwardens:breath/out"
+    ],
+    "subtitle": "subtitles.bellwardens.breath.out"
+  },
+  "breath.awaken": {
+    "sounds": [
+      "bellwardens:breath/awaken"
+    ],
+    "subtitle": "subtitles.bellwardens.breath.awaken"
+  },
+  "glass.shards": {
+    "sounds": [
+      "bellwardens:glass/shards"
+    ],
+    "subtitle": "subtitles.bellwardens.glass.shards"
+  },
+  "glass.pane": {
+    "sounds": [
+      "bellwardens:glass/pane"
+    ],
+    "subtitle": "subtitles.bellwardens.glass.pane"
+  },
+  "glass.bubble": {
+    "sounds": [
+      "bellwardens:glass/bubble"
+    ],
+    "subtitle": "subtitles.bellwardens.glass.bubble"
+  },
+  "glass.lens": {
+    "sounds": [
+      "bellwardens:glass/lens"
+    ],
+    "subtitle": "subtitles.bellwardens.glass.lens"
+  },
+  "glass.sing": {
+    "sounds": [
+      "bellwardens:glass/sing"
+    ],
+    "subtitle": "subtitles.bellwardens.glass.sing"
+  },
+  "glass.shatter": {
+    "sounds": [
+      "bellwardens:glass/shatter"
+    ],
+    "subtitle": "subtitles.bellwardens.glass.shatter"
+  },
+  "clay.knead": {
+    "sounds": [
+      "bellwardens:clay/knead"
+    ],
+    "subtitle": "subtitles.bellwardens.clay.knead"
+  },
+  "clay.splat": {
+    "sounds": [
+      "bellwardens:clay/splat"
+    ],
+    "subtitle": "subtitles.bellwardens.clay.splat"
+  },
+  "clay.wheel": {
+    "sounds": [
+      "bellwardens:clay/wheel"
+    ],
+    "subtitle": "subtitles.bellwardens.clay.wheel"
+  },
+  "clay.kiln": {
+    "sounds": [
+      "bellwardens:clay/kiln"
+    ],
+    "subtitle": "subtitles.bellwardens.clay.kiln"
+  },
+  "clay.bake": {
+    "sounds": [
+      "bellwardens:clay/bake"
+    ],
+    "subtitle": "subtitles.bellwardens.clay.bake"
+  },
+  "clay.crack": {
+    "sounds": [
+      "bellwardens:clay/crack"
+    ],
+    "subtitle": "subtitles.bellwardens.clay.crack"
+  },
+  "expanse.window_aim": {
+    "sounds": [
+      "bellwardens:expanse/window_aim"
+    ],
+    "subtitle": "subtitles.bellwardens.expanse.window_aim"
+  },
+  "expanse.window_flash": {
+    "sounds": [
+      "bellwardens:expanse/window_flash"
+    ],
+    "subtitle": "subtitles.bellwardens.expanse.window_flash"
+  },
+  "expanse.workshop_spin": {
+    "sounds": [
+      "bellwardens:expanse/workshop_spin"
+    ],
+    "subtitle": "subtitles.bellwardens.expanse.workshop_spin"
+  },
+  "expanse.workshop_heat": {
+    "sounds": [
+      "bellwardens:expanse/workshop_heat"
+    ],
+    "subtitle": "subtitles.bellwardens.expanse.workshop_heat"
+  },
+  "expanse.window_ambient": {
+    "sounds": [
+      {
+        "name": "bellwardens:expanse/window_ambient",
+        "stream": true
+      }
+    ]
+  },
+  "expanse.workshop_ambient": {
+    "sounds": [
+      {
+        "name": "bellwardens:expanse/workshop_ambient",
+        "stream": true
+      }
+    ]
+  },
+  "knot.throw": {
+    "sounds": [
+      "bellwardens:knot/throw"
+    ],
+    "subtitle": "subtitles.bellwardens.knot.throw"
+  },
+  "knot.snare": {
+    "sounds": [
+      "bellwardens:knot/snare"
+    ],
+    "subtitle": "subtitles.bellwardens.knot.snare"
+  },
+  "knot.stretch": {
+    "sounds": [
+      "bellwardens:knot/stretch"
+    ],
+    "subtitle": "subtitles.bellwardens.knot.stretch"
+  },
+  "knot.pluck": {
+    "sounds": [
+      "bellwardens:knot/pluck"
+    ],
+    "subtitle": "subtitles.bellwardens.knot.pluck"
+  },
+  "knot.swing": {
+    "sounds": [
+      "bellwardens:knot/swing"
+    ],
+    "subtitle": "subtitles.bellwardens.knot.swing"
+  },
+  "knot.cinch": {
+    "sounds": [
+      "bellwardens:knot/cinch"
+    ],
+    "subtitle": "subtitles.bellwardens.knot.cinch"
+  },
+  "post.letter": {
+    "sounds": [
+      "bellwardens:post/letter"
+    ],
+    "subtitle": "subtitles.bellwardens.post.letter"
+  },
+  "post.stamp": {
+    "sounds": [
+      "bellwardens:post/stamp"
+    ],
+    "subtitle": "subtitles.bellwardens.post.stamp"
+  },
+  "post.box": {
+    "sounds": [
+      "bellwardens:post/box"
+    ],
+    "subtitle": "subtitles.bellwardens.post.box"
+  },
+  "post.tube": {
+    "sounds": [
+      "bellwardens:post/tube"
+    ],
+    "subtitle": "subtitles.bellwardens.post.tube"
+  },
+  "post.parcel": {
+    "sounds": [
+      "bellwardens:post/parcel"
+    ],
+    "subtitle": "subtitles.bellwardens.post.parcel"
+  },
+  "post.burst": {
+    "sounds": [
+      "bellwardens:post/burst"
+    ],
+    "subtitle": "subtitles.bellwardens.post.burst"
+  },
+  "expanse.loom_lift": {
+    "sounds": [
+      "bellwardens:expanse/loom_lift"
+    ],
+    "subtitle": "subtitles.bellwardens.expanse.loom_lift"
+  },
+  "expanse.loom_beat": {
+    "sounds": [
+      "bellwardens:expanse/loom_beat"
+    ],
+    "subtitle": "subtitles.bellwardens.expanse.loom_beat"
+  },
+  "expanse.hall_dispatch": {
+    "sounds": [
+      "bellwardens:expanse/hall_dispatch"
+    ],
+    "subtitle": "subtitles.bellwardens.expanse.hall_dispatch"
+  },
+  "expanse.loom_ambient": {
+    "sounds": [
+      {
+        "name": "bellwardens:expanse/loom_ambient",
+        "stream": true
+      }
+    ]
+  },
+  "expanse.hall_ambient": {
+    "sounds": [
+      {
+        "name": "bellwardens:expanse/hall_ambient",
+        "stream": true
+      }
+    ]
+  },
+  "clock.wind": {
+    "sounds": [
+      "bellwardens:clock/wind"
+    ],
+    "subtitle": "subtitles.bellwardens.clock.wind"
+  },
+  "clock.tick": {
+    "sounds": [
+      "bellwardens:clock/tick"
+    ],
+    "subtitle": "subtitles.bellwardens.clock.tick"
+  },
+  "clock.gear": {
+    "sounds": [
+      "bellwardens:clock/gear"
+    ],
+    "subtitle": "subtitles.bellwardens.clock.gear"
+  },
+  "clock.pendulum": {
+    "sounds": [
+      "bellwardens:clock/pendulum"
+    ],
+    "subtitle": "subtitles.bellwardens.clock.pendulum"
+  },
+  "clock.oil": {
+    "sounds": [
+      "bellwardens:clock/oil"
+    ],
+    "subtitle": "subtitles.bellwardens.clock.oil"
+  },
+  "clock.cuckoo": {
+    "sounds": [
+      "bellwardens:clock/cuckoo"
+    ],
+    "subtitle": "subtitles.bellwardens.clock.cuckoo"
+  },
+  "clock.alarm": {
+    "sounds": [
+      "bellwardens:clock/alarm"
+    ],
+    "subtitle": "subtitles.bellwardens.clock.alarm"
+  },
+  "hive.buzz": {
+    "sounds": [
+      "bellwardens:hive/buzz"
+    ],
+    "subtitle": "subtitles.bellwardens.hive.buzz"
+  },
+  "hive.sting": {
+    "sounds": [
+      "bellwardens:hive/sting"
+    ],
+    "subtitle": "subtitles.bellwardens.hive.sting"
+  },
+  "hive.smoke": {
+    "sounds": [
+      "bellwardens:hive/smoke"
+    ],
+    "subtitle": "subtitles.bellwardens.hive.smoke"
+  },
+  "hive.wax": {
+    "sounds": [
+      "bellwardens:hive/wax"
+    ],
+    "subtitle": "subtitles.bellwardens.hive.wax"
+  },
+  "hive.cell": {
+    "sounds": [
+      "bellwardens:hive/cell"
+    ],
+    "subtitle": "subtitles.bellwardens.hive.cell"
+  },
+  "hive.honey": {
+    "sounds": [
+      "bellwardens:hive/honey"
+    ],
+    "subtitle": "subtitles.bellwardens.hive.honey"
+  },
+  "hive.swarm": {
+    "sounds": [
+      "bellwardens:hive/swarm"
+    ],
+    "subtitle": "subtitles.bellwardens.hive.swarm"
+  },
+  "expanse.dial_wind": {
+    "sounds": [
+      "bellwardens:expanse/dial_wind"
+    ],
+    "subtitle": "subtitles.bellwardens.expanse.dial_wind"
+  },
+  "expanse.dial_strike": {
+    "sounds": [
+      "bellwardens:expanse/dial_strike"
+    ],
+    "subtitle": "subtitles.bellwardens.expanse.dial_strike"
+  },
+  "expanse.comb_warn": {
+    "sounds": [
+      "bellwardens:expanse/comb_warn"
+    ],
+    "subtitle": "subtitles.bellwardens.expanse.comb_warn"
+  },
+  "expanse.comb_swarm": {
+    "sounds": [
+      "bellwardens:expanse/comb_swarm"
+    ],
+    "subtitle": "subtitles.bellwardens.expanse.comb_swarm"
+  },
+  "expanse.dial_ambient": {
+    "sounds": [
+      {
+        "name": "bellwardens:expanse/dial_ambient",
+        "stream": true
+      }
+    ]
+  },
+  "expanse.comb_ambient": {
+    "sounds": [
+      {
+        "name": "bellwardens:expanse/comb_ambient",
+        "stream": true
+      }
+    ]
+  },
+  "rime.fern": {
+    "sounds": [
+      "bellwardens:rime/fern"
+    ],
+    "subtitle": "subtitles.bellwardens.rime.fern"
+  },
+  "rime.eaves": {
+    "sounds": [
+      "bellwardens:rime/eaves"
+    ],
+    "subtitle": "subtitles.bellwardens.rime.eaves"
+  },
+  "rime.icicle": {
+    "sounds": [
+      "bellwardens:rime/icicle"
+    ],
+    "subtitle": "subtitles.bellwardens.rime.icicle"
+  },
+  "rime.hoar": {
+    "sounds": [
+      "bellwardens:rime/hoar"
+    ],
+    "subtitle": "subtitles.bellwardens.rime.hoar"
+  },
+  "rime.blizzard": {
+    "sounds": [
+      "bellwardens:rime/blizzard"
+    ],
+    "subtitle": "subtitles.bellwardens.rime.blizzard"
+  },
+  "rime.shatter": {
+    "sounds": [
+      "bellwardens:rime/shatter"
+    ],
+    "subtitle": "subtitles.bellwardens.rime.shatter"
+  },
+  "rust.magnet": {
+    "sounds": [
+      "bellwardens:rust/magnet"
+    ],
+    "subtitle": "subtitles.bellwardens.rust.magnet"
+  },
+  "rust.clank": {
+    "sounds": [
+      "bellwardens:rust/clank"
+    ],
+    "subtitle": "subtitles.bellwardens.rust.clank"
+  },
+  "rust.beam": {
+    "sounds": [
+      "bellwardens:rust/beam"
+    ],
+    "subtitle": "subtitles.bellwardens.rust.beam"
+  },
+  "rust.corrode": {
+    "sounds": [
+      "bellwardens:rust/corrode"
+    ],
+    "subtitle": "subtitles.bellwardens.rust.corrode"
+  },
+  "rust.belt": {
+    "sounds": [
+      "bellwardens:rust/belt"
+    ],
+    "subtitle": "subtitles.bellwardens.rust.belt"
+  },
+  "rust.crane": {
+    "sounds": [
+      "bellwardens:rust/crane"
+    ],
+    "subtitle": "subtitles.bellwardens.rust.crane"
+  },
+  "expanse.night_warn": {
+    "sounds": [
+      "bellwardens:expanse/night_warn"
+    ],
+    "subtitle": "subtitles.bellwardens.expanse.night_warn"
+  },
+  "expanse.night_fall": {
+    "sounds": [
+      "bellwardens:expanse/night_fall"
+    ],
+    "subtitle": "subtitles.bellwardens.expanse.night_fall"
+  },
+  "expanse.yard_warn": {
+    "sounds": [
+      "bellwardens:expanse/yard_warn"
+    ],
+    "subtitle": "subtitles.bellwardens.expanse.yard_warn"
+  },
+  "expanse.yard_strike": {
+    "sounds": [
+      "bellwardens:expanse/yard_strike"
+    ],
+    "subtitle": "subtitles.bellwardens.expanse.yard_strike"
+  },
+  "expanse.night_ambient": {
+    "sounds": [
+      {
+        "name": "bellwardens:expanse/night_ambient",
+        "stream": true
+      }
+    ]
+  },
+  "expanse.yard_ambient": {
+    "sounds": [
+      {
+        "name": "bellwardens:expanse/yard_ambient",
+        "stream": true
+      }
+    ]
+  },
+  "vow.swear": {
+    "sounds": [
+      "bellwardens:vow/swear"
+    ],
+    "subtitle": "subtitles.bellwardens.vow.swear"
+  },
+  "vow.fray": {
+    "sounds": [
+      "bellwardens:vow/fray"
+    ],
+    "subtitle": "subtitles.bellwardens.vow.fray"
+  },
+  "vow.break": {
+    "sounds": [
+      "bellwardens:vow/break"
+    ],
+    "subtitle": "subtitles.bellwardens.vow.break"
+  },
+  "vow.kept": {
+    "sounds": [
+      "bellwardens:vow/kept"
+    ],
+    "subtitle": "subtitles.bellwardens.vow.kept"
+  },
+  "word.rise": {
+    "sounds": [
+      "bellwardens:word/rise"
+    ],
+    "subtitle": "subtitles.bellwardens.word.rise"
+  },
+  "word.whisper": {
+    "sounds": [
+      "bellwardens:word/whisper"
+    ],
+    "subtitle": "subtitles.bellwardens.word.whisper"
+  },
+  "word.rest": {
+    "sounds": [
+      "bellwardens:word/rest"
+    ],
+    "subtitle": "subtitles.bellwardens.word.rest"
+  },
+  "voiceless.vow": {
+    "sounds": [
+      "bellwardens:voiceless/vow"
+    ],
+    "subtitle": "subtitles.bellwardens.voiceless.vow"
+  },
+  "voiceless.catch": {
+    "sounds": [
+      "bellwardens:voiceless/catch"
+    ],
+    "subtitle": "subtitles.bellwardens.voiceless.catch"
+  },
+  "voiceless.wool": {
+    "sounds": [
+      "bellwardens:voiceless/wool"
+    ],
+    "subtitle": "subtitles.bellwardens.voiceless.wool"
+  },
+  "voiceless.step": {
+    "sounds": [
+      "bellwardens:voiceless/step"
+    ],
+    "subtitle": "subtitles.bellwardens.voiceless.step"
+  },
+  "voiceless.drape": {
+    "sounds": [
+      "bellwardens:voiceless/drape"
+    ],
+    "subtitle": "subtitles.bellwardens.voiceless.drape"
+  },
+  "voiceless.slip": {
+    "sounds": [
+      "bellwardens:voiceless/slip"
+    ],
+    "subtitle": "subtitles.bellwardens.voiceless.slip"
+  },
+  "voiceless.hush": {
+    "sounds": [
+      "bellwardens:voiceless/hush"
+    ],
+    "subtitle": "subtitles.bellwardens.voiceless.hush"
+  },
+  "voiceless.return": {
+    "sounds": [
+      "bellwardens:voiceless/return"
+    ],
+    "subtitle": "subtitles.bellwardens.voiceless.return"
+  },
+  "ore.answer": {
+    "sounds": [
+      "bellwardens:ore/answer"
+    ],
+    "subtitle": "subtitles.bellwardens.ore.answer"
+  },
+  "casting.pour": {
+    "sounds": [
+      "bellwardens:casting/pour"
+    ],
+    "subtitle": "subtitles.bellwardens.casting.pour"
+  },
+  "casting.ring": {
+    "sounds": [
+      "bellwardens:casting/ring"
+    ],
+    "subtitle": "subtitles.bellwardens.casting.ring"
+  },
+  "casting.dull": {
+    "sounds": [
+      "bellwardens:casting/dull"
+    ],
+    "subtitle": "subtitles.bellwardens.casting.dull"
+  },
+  "gear.yoke": {
+    "sounds": [
+      "bellwardens:gear/yoke"
+    ],
+    "subtitle": "subtitles.bellwardens.gear.yoke"
+  },
+  "gear.lantern": {
+    "sounds": [
+      "bellwardens:gear/lantern"
+    ],
+    "subtitle": "subtitles.bellwardens.gear.lantern"
+  },
+  "gear.vane": {
+    "sounds": [
+      "bellwardens:gear/vane"
+    ],
+    "subtitle": "subtitles.bellwardens.gear.vane"
+  },
+  "gear.oar": {
+    "sounds": [
+      "bellwardens:gear/oar"
+    ],
+    "subtitle": "subtitles.bellwardens.gear.oar"
+  },
+  "gear.chalk": {
+    "sounds": [
+      "bellwardens:gear/chalk"
+    ],
+    "subtitle": "subtitles.bellwardens.gear.chalk"
+  },
+  "gear.chalk_close": {
+    "sounds": [
+      "bellwardens:gear/chalk_close"
+    ],
+    "subtitle": "subtitles.bellwardens.gear.chalk_close"
+  },
+  "gear.bells": {
+    "sounds": [
+      "bellwardens:gear/bells"
+    ],
+    "subtitle": "subtitles.bellwardens.gear.bells"
+  },
+  "shard.find": {
+    "sounds": [
+      "bellwardens:shard/find"
+    ],
+    "subtitle": "subtitles.bellwardens.shard.find"
+  },
+  "shard.wear": {
+    "sounds": [
+      "bellwardens:shard/wear"
+    ],
+    "subtitle": "subtitles.bellwardens.shard.wear"
+  },
+  "shard.whole": {
+    "sounds": [
+      "bellwardens:shard/whole"
+    ],
+    "subtitle": "subtitles.bellwardens.shard.whole"
+  },
+  "unheard.hurt": {
+    "sounds": [
+      "bellwardens:unheard/hurt"
+    ],
+    "subtitle": "subtitles.bellwardens.unheard.hurt"
+  },
+  "unheard.fade": {
+    "sounds": [
+      "bellwardens:unheard/fade"
+    ],
+    "subtitle": "subtitles.bellwardens.unheard.fade"
+  },
+  "unheard.gift": {
+    "sounds": [
+      "bellwardens:unheard/gift"
+    ],
+    "subtitle": "subtitles.bellwardens.unheard.gift"
+  },
+  "unheard.whistle": {
+    "sounds": [
+      "bellwardens:unheard/whistle"
+    ],
+    "subtitle": "subtitles.bellwardens.unheard.whistle"
+  },
+  "unheard.voice.whisper": {
+    "sounds": [
+      "bellwardens:unheard/voice/whisper"
+    ],
+    "subtitle": "subtitles.bellwardens.unheard.voice.whisper"
+  },
+  "unheard.voice.murmur": {
+    "sounds": [
+      "bellwardens:unheard/voice/murmur"
+    ],
+    "subtitle": "subtitles.bellwardens.unheard.voice.murmur"
+  },
+  "unheard.voice.call": {
+    "sounds": [
+      "bellwardens:unheard/voice/call"
+    ],
+    "subtitle": "subtitles.bellwardens.unheard.voice.call"
+  },
+  "unheard.voice.roar": {
+    "sounds": [
+      "bellwardens:unheard/voice/roar"
+    ],
+    "subtitle": "subtitles.bellwardens.unheard.voice.roar"
+  },
+  "unheard.voice.deep": {
+    "sounds": [
+      "bellwardens:unheard/voice/deep"
+    ],
+    "subtitle": "subtitles.bellwardens.unheard.voice.deep"
+  },
+  "unheard.act.match": {
+    "sounds": [
+      "bellwardens:unheard/act/match"
+    ],
+    "subtitle": "subtitles.bellwardens.unheard.act.match"
+  },
+  "unheard.act.mitten": {
+    "sounds": [
+      "bellwardens:unheard/act/mitten"
+    ],
+    "subtitle": "subtitles.bellwardens.unheard.act.mitten"
+  },
+  "unheard.act.key": {
+    "sounds": [
+      "bellwardens:unheard/act/key"
+    ],
+    "subtitle": "subtitles.bellwardens.unheard.act.key"
+  },
+  "unheard.act.inkwell": {
+    "sounds": [
+      "bellwardens:unheard/act/inkwell"
+    ],
+    "subtitle": "subtitles.bellwardens.unheard.act.inkwell"
+  },
+  "unheard.act.rocking_chair": {
+    "sounds": [
+      "bellwardens:unheard/act/rocking_chair"
+    ],
+    "subtitle": "subtitles.bellwardens.unheard.act.rocking_chair"
+  },
+  "unheard.act.kite": {
+    "sounds": [
+      "bellwardens:unheard/act/kite"
+    ],
+    "subtitle": "subtitles.bellwardens.unheard.act.kite"
+  },
+  "unheard.act.carousel_horse": {
+    "sounds": [
+      "bellwardens:unheard/act/carousel_horse"
+    ],
+    "subtitle": "subtitles.bellwardens.unheard.act.carousel_horse"
+  },
+  "unheard.act.kettle": {
+    "sounds": [
+      "bellwardens:unheard/act/kettle"
+    ],
+    "subtitle": "subtitles.bellwardens.unheard.act.kettle"
+  },
+  "unheard.act.wardrobe": {
+    "sounds": [
+      "bellwardens:unheard/act/wardrobe"
+    ],
+    "subtitle": "subtitles.bellwardens.unheard.act.wardrobe"
+  },
+  "unheard.act.lighthouse": {
+    "sounds": [
+      "bellwardens:unheard/act/lighthouse"
+    ],
+    "subtitle": "subtitles.bellwardens.unheard.act.lighthouse"
+  },
+  "unheard.act.accordion": {
+    "sounds": [
+      "bellwardens:unheard/act/accordion"
+    ],
+    "subtitle": "subtitles.bellwardens.unheard.act.accordion"
+  },
+  "unheard.act.windmill": {
+    "sounds": [
+      "bellwardens:unheard/act/windmill"
+    ],
+    "subtitle": "subtitles.bellwardens.unheard.act.windmill"
+  },
+  "unheard.act.bridge": {
+    "sounds": [
+      "bellwardens:unheard/act/bridge"
+    ],
+    "subtitle": "subtitles.bellwardens.unheard.act.bridge"
+  },
+  "unheard.act.choir": {
+    "sounds": [
+      "bellwardens:unheard/act/choir"
+    ],
+    "subtitle": "subtitles.bellwardens.unheard.act.choir"
+  },
+  "unheard.act.long_table": {
+    "sounds": [
+      "bellwardens:unheard/act/long_table"
+    ],
+    "subtitle": "subtitles.bellwardens.unheard.act.long_table"
+  },
+  "boss.rise": {
+    "subtitle": "subtitles.bellwardens.boss.rise",
+    "sounds": [
+      "bellwardens:boss/rise"
+    ]
+  },
+  "boss.stun": {
+    "subtitle": "subtitles.bellwardens.boss.stun",
+    "sounds": [
+      "bellwardens:boss/stun"
+    ]
+  },
+  "boss.fall": {
+    "subtitle": "subtitles.bellwardens.boss.fall",
+    "sounds": [
+      "bellwardens:boss/fall"
+    ]
+  },
+  "boss.rattle": {
+    "subtitle": "subtitles.bellwardens.boss.rattle",
+    "sounds": [
+      "bellwardens:boss/rattle"
+    ]
+  },
+  "boss.sweep": {
+    "subtitle": "subtitles.bellwardens.boss.sweep",
+    "sounds": [
+      "bellwardens:boss/sweep"
+    ]
+  },
+  "boss.stomp": {
+    "subtitle": "subtitles.bellwardens.boss.stomp",
+    "sounds": [
+      "bellwardens:boss/stomp"
+    ]
+  },
+  "boss.crows": {
+    "subtitle": "subtitles.bellwardens.boss.crows",
+    "sounds": [
+      "bellwardens:boss/crows"
+    ]
+  },
+  "boss.hoop": {
+    "subtitle": "subtitles.bellwardens.boss.hoop",
+    "sounds": [
+      "bellwardens:boss/hoop"
+    ]
+  },
+  "boss.barker": {
+    "subtitle": "subtitles.bellwardens.boss.barker",
+    "sounds": [
+      "bellwardens:boss/barker"
+    ]
+  },
+  "boss.chalk": {
+    "subtitle": "subtitles.bellwardens.boss.chalk",
+    "sounds": [
+      "bellwardens:boss/chalk"
+    ]
+  },
+  "boss.school_bell": {
+    "subtitle": "subtitles.bellwardens.boss.school_bell",
+    "sounds": [
+      "bellwardens:boss/school_bell"
+    ]
+  },
+  "boss.whistle": {
+    "subtitle": "subtitles.bellwardens.boss.whistle",
+    "sounds": [
+      "bellwardens:boss/whistle"
+    ]
+  },
+  "boss.train": {
+    "subtitle": "subtitles.bellwardens.boss.train",
+    "sounds": [
+      "bellwardens:boss/train"
+    ]
+  },
+  "boss.switch": {
+    "subtitle": "subtitles.bellwardens.boss.switch",
+    "sounds": [
+      "bellwardens:boss/switch"
+    ]
+  },
+  "boss.hush": {
+    "subtitle": "subtitles.bellwardens.boss.hush",
+    "sounds": [
+      "bellwardens:boss/hush"
+    ]
+  },
+  "boss.note": {
+    "subtitle": "subtitles.bellwardens.boss.note",
+    "sounds": [
+      "bellwardens:boss/note"
+    ]
+  },
+  "music.boss.field_watch": {
+    "sounds": [
+      {
+        "name": "bellwardens:music/boss/field_watch",
+        "stream": true
+      }
+    ]
+  },
+  "music.boss.fair": {
+    "sounds": [
+      {
+        "name": "bellwardens:music/boss/fair",
+        "stream": true
+      }
+    ]
+  },
+  "music.boss.classroom": {
+    "sounds": [
+      {
+        "name": "bellwardens:music/boss/classroom",
+        "stream": true
+      }
+    ]
+  },
+  "music.boss.switchman": {
+    "sounds": [
+      {
+        "name": "bellwardens:music/boss/switchman",
+        "stream": true
+      }
+    ]
+  },
+  "music.boss.silent": {
+    "sounds": [
+      {
+        "name": "bellwardens:music/boss/silent",
+        "stream": true
+      }
+    ]
+  },
+  "zone.unwrap": {
+    "subtitle": "subtitles.bellwardens.zone.unwrap",
+    "sounds": [
+      "bellwardens:zone/unwrap"
+    ]
+  },
+  "zone.free": {
+    "subtitle": "subtitles.bellwardens.zone.free",
+    "sounds": [
+      "bellwardens:zone/free"
+    ]
+  },
+  "zone.lift": {
+    "subtitle": "subtitles.bellwardens.zone.lift",
+    "sounds": [
+      "bellwardens:zone/lift"
+    ]
+  },
+  "zone.lose": {
+    "subtitle": "subtitles.bellwardens.zone.lose",
+    "sounds": [
+      "bellwardens:zone/lose"
+    ]
+  },
+  "zone.bundle": {
+    "subtitle": "subtitles.bellwardens.zone.bundle",
+    "sounds": [
+      "bellwardens:zone/bundle"
+    ]
+  },
+  "bell_night.fall": {
+    "subtitle": "subtitles.bellwardens.bell_night.fall",
+    "sounds": [
+      "bellwardens:bell_night/fall"
+    ]
+  },
+  "bell_night.dawn": {
+    "subtitle": "subtitles.bellwardens.bell_night.dawn",
+    "sounds": [
+      "bellwardens:bell_night/dawn"
+    ]
+  },
+  "quest.take": {
+    "subtitle": "subtitles.bellwardens.quest.take",
+    "sounds": [
+      "bellwardens:quest/take"
+    ]
+  },
+  "quest.step": {
+    "subtitle": "subtitles.bellwardens.quest.step",
+    "sounds": [
+      "bellwardens:quest/step"
+    ]
+  },
+  "quest.done": {
+    "subtitle": "subtitles.bellwardens.quest.done",
+    "sounds": [
+      "bellwardens:quest/done"
+    ]
+  },
+  "folk.wake": {
+    "subtitle": "subtitles.bellwardens.folk.wake",
+    "sounds": [
+      "bellwardens:folk/wake"
+    ]
+  },
+  "folk.trade": {
+    "subtitle": "subtitles.bellwardens.folk.trade",
+    "sounds": [
+      "bellwardens:folk/trade"
+    ]
+  },
+  "folk.rest": {
+    "subtitle": "subtitles.bellwardens.folk.rest",
+    "sounds": [
+      "bellwardens:folk/rest"
+    ]
+  },
+  "echo.knock": {
+    "subtitle": "subtitles.bellwardens.echo.knock",
+    "sounds": [
+      "bellwardens:echo/knock"
+    ]
+  },
+  "echo.open": {
+    "subtitle": "subtitles.bellwardens.echo.open",
+    "sounds": [
+      "bellwardens:echo/open"
+    ]
+  },
+  "house.knock": {
+    "subtitle": "subtitles.bellwardens.house.knock",
+    "sounds": [
+      "bellwardens:house/knock"
+    ]
+  },
+  "well.answer": {
+    "subtitle": "subtitles.bellwardens.well.answer",
+    "sounds": [
+      "bellwardens:well/answer"
+    ]
+  },
+  "folk.voice.odarka": {
+    "subtitle": "subtitles.bellwardens.folk.voice.odarka",
+    "sounds": [
+      "bellwardens:folk/voice/odarka"
+    ]
+  },
+  "folk.voice.yukhym": {
+    "subtitle": "subtitles.bellwardens.folk.voice.yukhym",
+    "sounds": [
+      "bellwardens:folk/voice/yukhym"
+    ]
+  },
+  "folk.voice.mokryna": {
+    "subtitle": "subtitles.bellwardens.folk.voice.mokryna",
+    "sounds": [
+      "bellwardens:folk/voice/mokryna"
+    ]
+  },
+  "folk.voice.sava": {
+    "subtitle": "subtitles.bellwardens.folk.voice.sava",
+    "sounds": [
+      "bellwardens:folk/voice/sava"
+    ]
+  },
+  "folk.voice.hnat": {
+    "subtitle": "subtitles.bellwardens.folk.voice.hnat",
+    "sounds": [
+      "bellwardens:folk/voice/hnat"
+    ]
+  },
+  "zone.ambient": {
+    "sounds": [
+      {
+        "name": "bellwardens:zone/ambient",
+        "stream": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BCB",
+    "PPP",
+    "L L"
+  ],
+  "result": {
+    "id": "bellwardens:casting_table"
+  },
+  "key": {
+    "B": {
+      "item": "bellwardens:bell_bronze_ingot"
+    },
+    "C": {
+      "item": "minecraft:clay"
+    },
+    "P": {
+      "tag": "minecraft:planks"
+    },
+    "L": {
+      "tag": "minecraft:logs"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "bellwardens:block/request_board",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "bellwardens:block/request_board",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "bellwardens:block/request_board",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "bellwardens:block/request_board",
+      "y": 270
+    }
+  }
+}

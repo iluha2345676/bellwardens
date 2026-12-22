@@ -1,0 +1,21 @@
+{
+  "type": "bellwardens:casting",
+  "ingredients": [
+    {
+      "item": "bellwardens:bell_bronze_ingot",
+      "count": 4
+    },
+    {
+      "item": "minecraft:bucket",
+      "count": 2
+    },
+    {
+      "tag": "minecraft:logs",
+      "count": 2
+    }
+  ],
+  "result": {
+    "id": "bellwardens:yoke"
+  },
+  "fill": 44
+}
